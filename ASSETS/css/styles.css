@@ -1,16 +1,20 @@
 body {
   font-family: Arial, Helvetica, sans-serif;
   margin: 20px;
-  background-color: #fbecea;
   line-height: 1.5;
-  h1 {
-  text-align: center;
-}
+  background-color: lightblue;
 }
 
+/* títulos en rojo */
+h1 {
+  color: red;
+  text-align: center;
+}
+
+/* imagen con tamaño específico y centrada */
 img {
-  max-width: 200px;
-  height: auto;
+  width: 400px;
+  height: 300px;
   display: block;
-  margin: 12px 0;
+  margin: auto;
 }
